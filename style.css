@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d19;
+    color: white;
+}
+
+header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0c1424;
+    border-bottom: 1px solid #1b2a43;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    direction: ltr;
+}
+
+.logo span, footer span {
+    color: #398cff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #b8c4d8;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #398cff;
+}
+
+.nav-btn {
+    background: #2879ed;
+    padding: 11px 20px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    min-height: 600px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background:
+    radial-gradient(circle at 80% 30%, #163b6b55, transparent 35%),
+    #080d19;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.badge {
+    color: #4a9bff;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #398cff;
+}
+
+.hero p {
+    color: #9caec8;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    background: #111d30;
+    padding: 8px;
+    border: 1px solid #263b5b;
+    border-radius: 12px;
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 12px;
+    min-width: 0;
+}
+
+.search-box button {
+    background: #2879ed;
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hero-card {
+    width: 300px;
+    min-width: 250px;
+    padding: 35px;
+    background: linear-gradient(145deg,#142b4a,#101827);
+    border: 1px solid #31598a;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px #0008;
+    text-align: center;
+    transform: rotate(-3deg);
+}
+
+.card-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero-card p {
+    margin-top: 15px;
+}
+
+.card-line {
+    height: 3px;
+    background: #398cff;
+    margin: 25px 0;
+}
+
+.hero-card small {
+    color: #398cff;
+    letter-spacing: 2px;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 45px 10px;
+    background: #101a2b;
+    text-align: center;
+}
+
+.stats h2 {
+    color: #398cff;
+    font-size: 35px;
+}
+
+.stats p {
+    color: #a9b8ce;
+}
+
+.jobs-section {
+    padding: 90px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title span {
+    color: #398cff;
+    letter-spacing: 3px;
+}
+
+.section-title h1 {
+    font-size: 38px;
+    margin: 10px;
+}
+
+.section-title p {
+    color: #9caec8;
+}
+
+.jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 25px;
+}
+
+.job-card {
+    padding: 25px;
+    background: #101a2b;
+    border: 1px solid #243b5b;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.job-card:hover {
+    transform: translateY(-8px);
+    border-color: #398cff;
+    box-shadow: 0 10px 35px #2879ed22;
+}
+
+.job-card h2 {
+    margin-bottom: 12px;
+}
+
+.job-card p {
+    color: #a9b8ce;
+    margin: 8px 0;
+}
+
+.job-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #2879ed;
+    color: white;
+    cursor: pointer;
+}
+
+.about {
+    text-align: center;
+    padding: 90px 10%;
+    background: #101a2b;
+}
+
+.about h1 {
+    color: #398cff;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #a9b8ce;
+    line-height: 2;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #8da0bc;
+}
+
+footer h2 {
+    color: white;
+    font-size: 30px;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+@media(max-width:800px) {
+
+    header {
+        height: auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .stats {
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+    .search-box {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+}

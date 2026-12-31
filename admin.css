@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #080d19;
+    color: white;
+}
+
+#login {
+    width: 350px;
+    max-width: 90%;
+    margin: 100px auto;
+    padding: 30px;
+    text-align: center;
+    background: #111d30;
+    border: 1px solid #294b77;
+    border-radius: 15px;
+}
+
+#login h1 span {
+    color: #398cff;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    background: #0b1525;
+    border: 1px solid #29415f;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+}
+
+button {
+    padding: 12px 18px;
+    background: #2879ed;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#login button {
+    width: 100%;
+}
+
+#dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+aside {
+    width: 240px;
+    padding: 25px;
+    background: #101a2b;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+aside h2 {
+    color: #398cff;
+}
+
+main {
+    flex: 1;
+    padding: 35px;
+    min-width: 0;
+}
+
+.panel {
+    margin-top: 30px;
+    padding: 25px;
+    background: #111d30;
+    border: 1px solid #243b5b;
+    border-radius: 12px;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.stats div {
+    background: #1a2b44;
+    padding: 25px;
+    border-radius: 12px;
+    min-width: 150px;
+}
+
+.stats h2 {
+    color: #398cff;
+    font-size: 30px;
+}
+
+#jobList > div,
+#applicationList > div {
+    padding: 15px;
+    margin: 12px 0;
+    background: #1a2b44;
+    border-radius: 10px;
+}
+
+@media(max-width:700px) {
+
+    #dashboard {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    main {
+        padding: 15px;
+    }
+}

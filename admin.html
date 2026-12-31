@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAREERX Admin</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div id="login">
+
+    <h1>CAREER<span>X</span></h1>
+    <h3>ADMIN PANEL</h3>
+
+    <input id="username" placeholder="اسم المستخدم">
+    <input id="password" type="password" placeholder="كلمة المرور">
+
+    <button onclick="login()">تسجيل الدخول</button>
+
+    <p id="error"></p>
+
+</div>
+
+<div id="dashboard" style="display:none">
+
+    <aside>
+        <h2>CAREERX</h2>
+
+        <button onclick="showSection('overview')">الرئيسية</button>
+        <button onclick="showSection('add')">إضافة وظيفة</button>
+        <button onclick="showSection('manage')">إدارة الوظائف</button>
+        <button onclick="showSection('applications')">طلبات التقديم</button>
+
+        <button onclick="logout()">تسجيل الخروج</button>
+    </aside>
+
+    <main>
+
+        <h1>لوحة التحكم</h1>
+        <p>مرحباً بك في إدارة CAREERX</p>
+
+        <section id="overview" class="panel">
+
+            <div class="stats">
+                <div>
+                    <h2 id="totalJobs">0</h2>
+                    <p>الوظائف</p>
+                </div>
+
+                <div>
+                    <h2 id="totalApplications">0</h2>
+                    <p>طلبات التقديم</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="add" class="panel" style="display:none">
+
+            <h2>إضافة وظيفة جديدة</h2>
+
+            <input id="title" placeholder="اسم الوظيفة">
+            <input id="company" placeholder="اسم الشركة">
+            <input id="location" placeholder="الموقع">
+            <input id="salary" placeholder="الراتب">
+            <input id="type" placeholder="نوع العمل">
+
+            <button onclick="addJob()">نشر الوظيفة</button>
+
+        </section>
+
+        <section id="manage" class="panel" style="display:none">
+
+            <h2>إدارة الوظائف</h2>
+
+            <div id="jobList"></div>
+
+        </section>
+
+        <section id="applications" class="panel" style="display:none">
+
+            <h2>طلبات التقديم</h2>
+
+            <div id="applicationList"></div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
